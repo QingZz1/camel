@@ -12,6 +12,8 @@
 # limitations under the License.
 # ========= Copyright 2023-2024 @ CAMEL-AI.org. All Rights Reserved. =========
 from camel.agents import ChatAgent
+from camel.models import ModelFactory
+from camel.types import ModelPlatformType
 from camel.configs import LiteLLMConfig
 from camel.models import ModelFactory
 from camel.types import ModelPlatformType
@@ -19,7 +21,7 @@ from camel.types import ModelPlatformType
 model = ModelFactory.create(
     model_platform=ModelPlatformType.LITELLM,
     model_type="gpt-4o",
-    model_config_dict=LiteLLMConfig(temperature=0.2).as_dict(),
+    model_config_dict={"temperature": 0.2},
 )
 
 # Define system message
