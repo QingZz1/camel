@@ -5,6 +5,9 @@ build-backend = "hatchling.build"
 [project]
 name = "camel-ai"
 version = "0.2.68"
+dependencies = [
+    "aiohttp>=3.9.0",
+    "numpy",
 description = "Communicative Agents for AI Society Study"
 authors = [{ name = "CAMEL-AI.org" }]
 requires-python = ">=3.10,<3.13"
