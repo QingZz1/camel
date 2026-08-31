@@ -25,7 +25,6 @@ from camel.toolkits import (
     AudioAnalysisToolkit,
     Crawl4AIToolkit,
     EdgeOnePagesMCPToolkit,
-    ExcelToolkit,
     FileWriteToolkit,
     # GoogleDriveMCPToolkit,
     HumanToolkit,
