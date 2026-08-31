@@ -107,7 +107,6 @@ class NpmBuildHook(BuildHookInterface):
         self, ts_dir: Path
     ) -> Tuple[Optional[str], Optional[str], bool]:
         """Check Node.js and npm versions against requirements."""
-        node_version = None
         npm_version = None
         versions_ok = True
 
