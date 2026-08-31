@@ -5,6 +5,9 @@
 ## FunctionCallingMessage
 
 ```python
+from camel.messages import FunctionCallingMessage
+
+
 class FunctionCallingMessage(BaseMessage):
 ```
 
