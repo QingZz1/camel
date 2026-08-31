@@ -11,6 +11,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 # ========= Copyright 2023-2024 @ CAMEL-AI.org. All Rights Reserved. =========
+import json
+from typing import Any, Dict, List, Optional, Tuple, Union
 
 # Enables postponed evaluation of annotations (for string-based type hints)
 from __future__ import annotations
