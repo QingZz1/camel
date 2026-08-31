@@ -83,8 +83,6 @@ rag = [
     "pandasai>=2.3.0,<3",
     "crawl4ai>=0.3.745",
     "pyobvector>=0.1.18",
-    "google-genai>=1.13.0",
-    "chunkr-ai>=0.0.50",
 ]
 web_tools = [
     "duckduckgo-search>=6.3.5,<7",
