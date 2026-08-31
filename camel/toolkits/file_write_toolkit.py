@@ -65,7 +65,7 @@ class FileWriteToolkit(BaseToolkit):
         )
 
     def _resolve_filepath(self, file_path: str) -> Path:
-        r"""Convert the given string path to a Path object.
+        """Convert the given string path to a Path object.
 
         If the provided path is not absolute, it is made relative to the
         default output directory. The filename part is sanitized to replace
