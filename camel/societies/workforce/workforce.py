@@ -46,6 +46,31 @@ from camel.societies.workforce.role_playing_worker import RolePlayingWorker
 from camel.societies.workforce.single_agent_worker import SingleAgentWorker
 from camel.societies.workforce.task_channel import TaskChannel
 from camel.societies.workforce.utils import (
+    check_task_completion,
+    check_task_completion_with_toolkit,
+    check_task_completion_with_toolkit_and_model,
+    check_task_completion_with_toolkit_and_model_for_multi_turn,
+    get_task_prompt,
+    get_task_prompt_with_toolkit,
+    get_task_prompt_with_toolkit_and_model,
+    get_task_prompt_with_toolkit_and_model_for_multi_turn,
+    is_task_complete,
+    is_task_complete_with_toolkit,
+    is_task_complete_with_toolkit_and_model,
+    is_task_complete_with_toolkit_and_model_for_multi_turn,
+    parse_task_prompt,
+    parse_task_prompt_with_toolkit,
+    parse_task_prompt_with_toolkit_and_model,
+    parse_task_prompt_with_toolkit_and_model_for_multi_turn,
+)
+from camel.societies.workforce.worker import Worker
+from camel.tasks.task import Task
+from camel.toolkits import CodeExecutionToolkit, SearchToolkit
+from camel.types import TaskType
+from camel.utils import get_system_message
+from camel.memories.records import MessageRecord
+from camel.societies.workforce.task_channel import TaskChannel
+from camel.societies.workforce.utils import (
     TaskAssignment,
     TaskAssignResult,
     WorkerConf,
