@@ -2,11 +2,12 @@
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
-[project]
-name = "camel-ai"
-version = "0.2.63"
-description = "Communicative Agents for AI Society Study"
-authors = [{ name = "CAMEL-AI.org" }]
+[dependency-groups]
+dev = [
+    "pytest>=8.3.2,<9",
+    "pytest-asyncio>=0.23.8,<0.24",
+    "pytest-cov>=5,<6",
+    "pytest-xdist>=3.5.0,<4",
 requires-python = ">=3.10,<3.13"
 readme = "README.md"
 license = "Apache-2.0"
