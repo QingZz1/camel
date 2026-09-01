@@ -65,6 +65,7 @@ docs = [
     "myst-parser",
     "nbsphinx",
     "sphinxext-rediraffe>=0.2.7,<0.3",
+    "pytest-cov",
 ]
 rag = [
     "numpy>=1.2,<=2.2",
