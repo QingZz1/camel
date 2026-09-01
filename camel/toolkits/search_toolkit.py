@@ -11,6 +11,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 # ========= Copyright 2023-2024 @ CAMEL-AI.org. All Rights Reserved. =========
+from typing import Any, Dict, List, Literal, Optional, TypeAlias, Union, cast
+
 import os
 from typing import Any, Dict, List, Literal, Optional, TypeAlias, Union, cast
 
@@ -37,6 +39,8 @@ class SearchToolkit(BaseToolkit):
         timeout: Optional[float] = None,
         number_of_result_pages: int = 10,
         exclude_domains: Optional[List[str]] = None,
+        llm: Optional[BaseLLM] = None,
+        task_prompt: Optional[str] = None,
     ):
         r"""Initializes the RedditToolkit with the specified number of retries
         and delay.
