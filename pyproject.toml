@@ -378,6 +378,10 @@ default-groups = [
     "docs",
 ]
 
+[dependency-groups]
+dev = []
+docs = []
+
 [tool.hatch.build.targets.sdist]
 include = ["camel"]
 
